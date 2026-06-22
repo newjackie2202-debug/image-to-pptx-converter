@@ -1,0 +1,6 @@
+{
+  "name": "Image to PPTX Converter",
+  "description": "Upload images, reorder them, and convert them into a PowerPoint presentation where each image is a slide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
